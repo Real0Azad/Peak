@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:52:26.728238Z",
+  "updated_at": "2026-11-29T06:16:01.540713Z",
   "counts": {
     "currencies": 36,
     "coins": 24,
@@ -628,71 +628,71 @@
     "silver_925": {
       "slug": "silver_925",
       "name": "گرم نقره ۹۲۵",
-      "price_raw": "4,109,420",
-      "price": 4109420,
+      "price_raw": "4,143,780",
+      "price": 4143780,
       "category": "gold"
     },
     "silver_999": {
       "slug": "silver_999",
       "name": "گرم نقره ۹۹۹",
-      "price_raw": "4,442,600",
-      "price": 4442600,
+      "price_raw": "4,479,800",
+      "price": 4479800,
       "category": "gold"
     },
     "ime_fund_atash": {
       "slug": "ime_fund_atash",
       "name": "صندوق طلای آتش",
-      "price_raw": "46,080",
-      "price": 46080,
+      "price_raw": "34,056",
+      "price": 34056,
       "category": "gold"
     },
     "ime_fund_alton": {
       "slug": "ime_fund_alton",
       "name": "صندوق طلای آلتون",
-      "price_raw": "81,517",
-      "price": 81517,
+      "price_raw": "60,316",
+      "price": 60316,
       "category": "gold"
     },
     "ime_fund_emerald": {
       "slug": "ime_fund_emerald",
       "name": "صندوق طلای امرالد",
-      "price_raw": "34,671",
-      "price": 34671,
+      "price_raw": "24,734",
+      "price": 24734,
       "category": "gold"
     },
     "ime_fund_tabesh": {
       "slug": "ime_fund_tabesh",
       "name": "صندوق طلای تابش",
-      "price_raw": "103,200",
-      "price": 103200,
+      "price_raw": "74,500",
+      "price": 74500,
       "category": "gold"
     },
     "ime_fund_jaam_tala": {
       "slug": "ime_fund_jaam_tala",
       "name": "صندوق طلای جام طلا",
-      "price_raw": "23,272",
-      "price": 23272,
+      "price_raw": "17,538",
+      "price": 17538,
       "category": "gold"
     },
     "ime_fund_javaher": {
       "slug": "ime_fund_javaher",
       "name": "صندوق طلای جواهر",
-      "price_raw": "95,613",
-      "price": 95613,
+      "price_raw": "68,661",
+      "price": 68661,
       "category": "gold"
     },
     "ime_fund_derakhshan": {
       "slug": "ime_fund_derakhshan",
       "name": "صندوق طلای درخشان",
-      "price_raw": "46,128",
-      "price": 46128,
+      "price_raw": "34,405",
+      "price": 34405,
       "category": "gold"
     },
     "ime_fund_dorna": {
       "slug": "ime_fund_dorna",
       "name": "صندوق طلای درنا",
-      "price_raw": "29,270",
-      "price": 29270,
+      "price_raw": "21,747",
+      "price": 21747,
       "category": "gold"
     },
     "ime_fund_roz_toranj": {
