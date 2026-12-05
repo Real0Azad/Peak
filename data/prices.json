@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:25:43.793150Z",
+  "updated_at": "2026-12-05T12:28:40.200466Z",
   "counts": {
     "currencies": 36,
     "coins": 24,
@@ -124,281 +124,281 @@
     "price_dollar_rl": {
       "slug": "price_dollar_rl",
       "name": "دلار",
-      "price_raw": "2,940,500",
-      "price": 2940500,
+      "price_raw": "2,940,000",
+      "price": 2940000,
       "category": "currencies"
     },
     "price_eur": {
       "slug": "price_eur",
       "name": "یورو",
-      "price_raw": "3,280,400",
-      "price": 3280400,
+      "price_raw": "3,229,400",
+      "price": 3229400,
       "category": "currencies"
     },
     "price_aed": {
       "slug": "price_aed",
       "name": "درهم امارات",
-      "price_raw": "825,510",
-      "price": 825510,
+      "price_raw": "812,170",
+      "price": 812170,
       "category": "currencies"
     },
     "price_gbp": {
       "slug": "price_gbp",
       "name": "پوند انگلیس",
-      "price_raw": "3,926,100",
-      "price": 3926100,
+      "price_raw": "3,868,200",
+      "price": 3868200,
       "category": "currencies"
     },
     "price_try": {
       "slug": "price_try",
       "name": "لیر ترکیه",
-      "price_raw": "59,600",
-      "price": 59600,
+      "price_raw": "58,700",
+      "price": 58700,
       "category": "currencies"
     },
     "price_chf": {
       "slug": "price_chf",
       "name": "فرانک سوئیس",
-      "price_raw": "3,571,000",
-      "price": 3571000,
+      "price_raw": "3,496,100",
+      "price": 3496100,
       "category": "currencies"
     },
     "price_cny": {
       "slug": "price_cny",
       "name": "یوان چین",
-      "price_raw": "454,600",
-      "price": 454600,
+      "price_raw": "446,400",
+      "price": 446400,
       "category": "currencies"
     },
     "price_jpy": {
       "slug": "price_jpy",
       "name": "ین ژاپن (100 ین)",
-      "price_raw": "1,889,250",
-      "price": 1889250,
+      "price_raw": "1,854,590",
+      "price": 1854590,
       "category": "currencies"
     },
     "price_krw": {
       "slug": "price_krw",
       "name": "وون کره جنوبی",
-      "price_raw": "2,287",
-      "price": 2287,
+      "price_raw": "2,257",
+      "price": 2257,
       "category": "currencies"
     },
     "price_cad": {
       "slug": "price_cad",
       "name": "دلار کانادا",
-      "price_raw": "2,121,200",
-      "price": 2121200,
+      "price_raw": "2,092,800",
+      "price": 2092800,
       "category": "currencies"
     },
     "price_aud": {
       "slug": "price_aud",
       "name": "دلار استرالیا",
-      "price_raw": "2,001,700",
-      "price": 2001700,
+      "price_raw": "1,961,500",
+      "price": 1961500,
       "category": "currencies"
     },
     "price_nzd": {
       "slug": "price_nzd",
       "name": "دلار نیوزیلند",
-      "price_raw": "1,634,800",
-      "price": 1634800,
+      "price_raw": "1,603,900",
+      "price": 1603900,
       "category": "currencies"
     },
     "price_sgd": {
       "slug": "price_sgd",
       "name": "دلار سنگاپور",
-      "price_raw": "2,337,500",
-      "price": 2337500,
+      "price_raw": "2,298,400",
+      "price": 2298400,
       "category": "currencies"
     },
     "price_inr": {
       "slug": "price_inr",
       "name": "روپیه هند",
-      "price_raw": "32,490",
-      "price": 32490,
+      "price_raw": "31,960",
+      "price": 31960,
       "category": "currencies"
     },
     "price_pkr": {
       "slug": "price_pkr",
       "name": "روپیه پاکستان",
-      "price_raw": "10,809",
-      "price": 10809,
+      "price_raw": "10,969",
+      "price": 10969,
       "category": "currencies"
     },
     "price_iqd": {
       "slug": "price_iqd",
       "name": "دینار عراق",
-      "price_raw": "1,941",
-      "price": 1941,
+      "price_raw": "1,915",
+      "price": 1915,
       "category": "currencies"
     },
     "price_syp": {
       "slug": "price_syp",
       "name": "پوند سوریه",
-      "price_raw": "24,904",
-      "price": 24904,
+      "price_raw": "24,505",
+      "price": 24505,
       "category": "currencies"
     },
     "price_afn": {
       "slug": "price_afn",
       "name": "افغانی",
-      "price_raw": "45,120",
-      "price": 45120,
+      "price_raw": "44,410",
+      "price": 44410,
       "category": "currencies"
     },
     "price_dkk": {
       "slug": "price_dkk",
       "name": "کرون دانمارک",
-      "price_raw": "438,300",
-      "price": 438300,
+      "price_raw": "431,500",
+      "price": 431500,
       "category": "currencies"
     },
     "price_sek": {
       "slug": "price_sek",
       "name": "کرون سوئد",
-      "price_raw": "292,100",
-      "price": 292100,
+      "price_raw": "287,400",
+      "price": 287400,
       "category": "currencies"
     },
     "price_nok": {
       "slug": "price_nok",
       "name": "کرون نروژ",
-      "price_raw": "307,000",
-      "price": 307000,
+      "price_raw": "300,800",
+      "price": 300800,
       "category": "currencies"
     },
     "price_sar": {
       "slug": "price_sar",
       "name": "ریال عربستان",
-      "price_raw": "806,350",
-      "price": 806350,
+      "price_raw": "793,300",
+      "price": 793300,
       "category": "currencies"
     },
     "price_qar": {
       "slug": "price_qar",
       "name": "ریال قطر",
-      "price_raw": "820,600",
-      "price": 820600,
+      "price_raw": "840,000",
+      "price": 840000,
       "category": "currencies"
     },
     "price_omr": {
       "slug": "price_omr",
       "name": "ریال عمان",
-      "price_raw": "7,871,900",
-      "price": 7871900,
+      "price_raw": "7,746,700",
+      "price": 7746700,
       "category": "currencies"
     },
     "price_kwd": {
       "slug": "price_kwd",
       "name": "دینار کویت",
-      "price_raw": "9,746,500",
-      "price": 9746500,
+      "price_raw": "9,588,700",
+      "price": 9588700,
       "category": "currencies"
     },
     "price_bhd": {
       "slug": "price_bhd",
       "name": "دینار بحرین",
-      "price_raw": "8,042,500",
-      "price": 8042500,
+      "price_raw": "7,914,700",
+      "price": 7914700,
       "category": "currencies"
     },
     "price_myr": {
       "slug": "price_myr",
       "name": "رینگیت مالزی",
-      "price_raw": "726,700",
-      "price": 726700,
+      "price_raw": "711,400",
+      "price": 711400,
       "category": "currencies"
     },
     "price_thb": {
       "slug": "price_thb",
       "name": "بات تایلند",
-      "price_raw": "89,600",
-      "price": 89600,
+      "price_raw": "87,850",
+      "price": 87850,
       "category": "currencies"
     },
     "price_hkd": {
       "slug": "price_hkd",
       "name": "دلار هنگ کنگ",
-      "price_raw": "386,500",
-      "price": 386500,
+      "price_raw": "380,300",
+      "price": 380300,
       "category": "currencies"
     },
     "price_rub": {
       "slug": "price_rub",
       "name": "روبل روسیه",
-      "price_raw": "36,630",
-      "price": 36630,
+      "price_raw": "35,730",
+      "price": 35730,
       "category": "currencies"
     },
     "price_azn": {
       "slug": "price_azn",
       "name": "منات آذربایجان",
-      "price_raw": "1,779,300",
-      "price": 1779300,
+      "price_raw": "1,750,500",
+      "price": 1750500,
       "category": "currencies"
     },
     "price_amd": {
       "slug": "price_amd",
       "name": "درام ارمنستان",
-      "price_raw": "8,120",
-      "price": 8120,
+      "price_raw": "8,010",
+      "price": 8010,
       "category": "currencies"
     },
     "price_gel": {
       "slug": "price_gel",
       "name": "لاری گرجستان",
-      "price_raw": "1,165,700",
-      "price": 1165700,
+      "price_raw": "1,147,000",
+      "price": 1147000,
       "category": "currencies"
     },
     "price_kgs": {
       "slug": "price_kgs",
       "name": "سوم قرقیزستان",
-      "price_raw": "34,610",
-      "price": 34610,
+      "price_raw": "34,050",
+      "price": 34050,
       "category": "currencies"
     },
     "price_tjs": {
       "slug": "price_tjs",
       "name": "سامانی تاجیکستان",
-      "price_raw": "315,900",
-      "price": 315900,
+      "price_raw": "312,200",
+      "price": 312200,
       "category": "currencies"
     },
     "price_tmt": {
       "slug": "price_tmt",
       "name": "منات ترکمنستان",
-      "price_raw": "829,300",
-      "price": 829300,
+      "price_raw": "813,600",
+      "price": 813600,
       "category": "currencies"
     },
     "sekee": {
       "slug": "sekee",
       "name": "سکه امامی",
-      "price_raw": "2,689,850,000",
-      "price": 2689850000,
+      "price_raw": "2,638,450,000",
+      "price": 2638450000,
       "category": "coins"
     },
     "sekeb": {
       "slug": "sekeb",
       "name": "سکه بهار آزادی",
-      "price_raw": "2,610,300,000",
-      "price": 2610300000,
+      "price_raw": "2,581,850,000",
+      "price": 2581850000,
       "category": "coins"
     },
     "nim": {
       "slug": "nim",
       "name": "نیم سکه",
-      "price_raw": "1,409,900,000",
-      "price": 1409900000,
+      "price_raw": "1,386,800,000",
+      "price": 1386800000,
       "category": "coins"
     },
     "rob": {
       "slug": "rob",
       "name": "ربع سکه",
-      "price_raw": "770,000,000",
-      "price": 770000000,
+      "price_raw": "754,900,000",
+      "price": 754900000,
       "category": "coins"
     },
     "gerami": {
@@ -411,29 +411,29 @@
     "retail_sekee": {
       "slug": "retail_sekee",
       "name": "سکه امامی",
-      "price_raw": "2,699,900,000",
-      "price": 2699900000,
+      "price_raw": "2,648,400,000",
+      "price": 2648400000,
       "category": "coins"
     },
     "retail_sekeb": {
       "slug": "retail_sekeb",
       "name": "سکه بهار آزادی",
-      "price_raw": "2,616,200,000",
-      "price": 2616200000,
+      "price_raw": "2,587,900,000",
+      "price": 2587900000,
       "category": "coins"
     },
     "retail_nim": {
       "slug": "retail_nim",
       "name": "نیم سکه",
-      "price_raw": "1,413,900,000",
-      "price": 1413900000,
+      "price_raw": "1,390,800,000",
+      "price": 1390800000,
       "category": "coins"
     },
     "retail_rob": {
       "slug": "retail_rob",
       "name": "ربع سکه",
-      "price_raw": "773,000,000",
-      "price": 773000000,
+      "price_raw": "757,900,000",
+      "price": 757900000,
       "category": "coins"
     },
     "retail_gerami": {
@@ -446,36 +446,36 @@
     "coin_blubber": {
       "slug": "coin_blubber",
       "name": "حباب سکه امامی",
-      "price_raw": "2,290,000",
-      "price": 2290000,
+      "price_raw": "23,580,000",
+      "price": 23580000,
       "category": "coins"
     },
     "sekeb_blubber": {
       "slug": "sekeb_blubber",
       "name": "حباب سکه بهار آزادی",
-      "price_raw": "77,410,000",
-      "price": 77410000,
+      "price_raw": "80,030,000",
+      "price": 80030000,
       "category": "coins"
     },
     "nim_blubber": {
       "slug": "nim_blubber",
       "name": "حباب نیم سکه",
-      "price_raw": "66,560,000",
-      "price": 66560000,
+      "price_raw": "56,300,000",
+      "price": 56300000,
       "category": "coins"
     },
     "rob_blubber": {
       "slug": "rob_blubber",
       "name": "حباب ربع سکه",
-      "price_raw": "98,310,000",
-      "price": 98310000,
+      "price_raw": "89,620,000",
+      "price": 89620000,
       "category": "coins"
     },
     "gerami_blubber": {
       "slug": "gerami_blubber",
       "name": "حباب سکه گرمی",
-      "price_raw": "59,320,000",
-      "price": 59320000,
+      "price_raw": "62,480,000",
+      "price": 62480000,
       "category": "coins"
     },
     "gc16": {
@@ -544,85 +544,85 @@
     "geram18": {
       "slug": "geram18",
       "name": "طلای 18 عیار / 750",
-      "price_raw": "268,376,000",
-      "price": 268376000,
+      "price_raw": "262,420,000",
+      "price": 262420000,
       "category": "gold"
     },
     "gold_740k": {
       "slug": "gold_740k",
       "name": "طلای 18 عیار / 740",
-      "price_raw": "264,797,000",
-      "price": 264797000,
+      "price_raw": "258,912,000",
+      "price": 258912000,
       "category": "gold"
     },
     "geram24": {
       "slug": "geram24",
       "name": "طلای ۲۴ عیار",
-      "price_raw": "357,831,000",
-      "price": 357831000,
+      "price_raw": "349,889,000",
+      "price": 349889000,
       "category": "gold"
     },
     "gold_mini_size": {
       "slug": "gold_mini_size",
       "name": "طلای دست دوم",
-      "price_raw": "264,797,270",
-      "price": 264797270,
+      "price_raw": "258,911,620",
+      "price": 258911620,
       "category": "gold"
     },
     "mesghal": {
       "slug": "mesghal",
       "name": "مثقال طلا",
-      "price_raw": "1,162,460,000",
-      "price": 1162460000,
+      "price_raw": "1,136,690,000",
+      "price": 1136690000,
       "category": "gold"
     },
     "gold_17": {
       "slug": "gold_17",
       "name": "مثقال / بدون حباب",
-      "price_raw": "1,192,369,000",
-      "price": 1192369000,
+      "price_raw": "1,180,976,000",
+      "price": 1180976000,
       "category": "gold"
     },
     "gold_17_transfer": {
       "slug": "gold_17_transfer",
       "name": "حباب آبشده",
-      "price_raw": "54,027,815",
-      "price": 54027815,
+      "price_raw": "32,435,073",
+      "price": 32435073,
       "category": "gold"
     },
     "gold_17_coin": {
       "slug": "gold_17_coin",
       "name": "مثقال / بر مبنای سکه",
-      "price_raw": "1,187,960,960",
-      "price": 1187960960,
+      "price_raw": "1,165,658,260",
+      "price": 1165658260,
       "category": "gold"
     },
     "gold_futures": {
       "slug": "gold_futures",
       "name": "آبشده نقدی",
-      "price_raw": "1,138,370,000",
-      "price": 1138370000,
+      "price_raw": "1,148,650,000",
+      "price": 1148650000,
       "category": "gold"
     },
     "gold_melted_transfer": {
       "slug": "gold_melted_transfer",
       "name": "آبشده معاملاتی",
-      "price_raw": "1,162,520,000",
-      "price": 1162520000,
+      "price_raw": "1,136,670,000",
+      "price": 1136670000,
       "category": "gold"
     },
     "gold_melted_wholesale": {
       "slug": "gold_melted_wholesale",
       "name": "آبشده بنکداری",
-      "price_raw": "1,163,050,000",
-      "price": 1163050000,
+      "price_raw": "1,137,250,000",
+      "price": 1137250000,
       "category": "gold"
     },
     "gold_world_futures": {
       "slug": "gold_world_futures",
       "name": "آبشده کمتر از کیلو",
-      "price_raw": "1,162,550,000",
-      "price": 1162550000,
+      "price_raw": "1,136,750,000",
+      "price": 1136750000,
       "category": "gold"
     },
     "silver_925": {
