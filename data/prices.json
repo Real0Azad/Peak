@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:05:29.979648Z",
+  "updated_at": "2026-12-07T01:24:59.750545Z",
   "counts": {
     "currencies": 36,
     "coins": 24,
@@ -124,8 +124,8 @@
     "price_dollar_rl": {
       "slug": "price_dollar_rl",
       "name": "دلار",
-      "price_raw": "2,933,800",
-      "price": 2933800,
+      "price_raw": "2,925,000",
+      "price": 2925000,
       "category": "currencies"
     },
     "price_eur": {
@@ -572,8 +572,8 @@
     "mesghal": {
       "slug": "mesghal",
       "name": "مثقال طلا",
-      "price_raw": "1,130,550,000",
-      "price": 1130550000,
+      "price_raw": "1,130,470,000",
+      "price": 1130470000,
       "category": "gold"
     },
     "gold_17": {
@@ -600,8 +600,8 @@
     "gold_futures": {
       "slug": "gold_futures",
       "name": "آبشده نقدی",
-      "price_raw": "1,124,120,000",
-      "price": 1124120000,
+      "price_raw": "1,124,140,000",
+      "price": 1124140000,
       "category": "gold"
     },
     "gold_melted_transfer": {
