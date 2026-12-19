@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:04:21.837773Z",
+  "updated_at": "2026-12-19T23:18:23.164213Z",
   "counts": {
     "currencies": 36,
     "coins": 24,
@@ -138,8 +138,8 @@
     "price_aed": {
       "slug": "price_aed",
       "name": "درهم امارات",
-      "price_raw": "789,570",
-      "price": 789570,
+      "price_raw": "789,610",
+      "price": 789610,
       "category": "currencies"
     },
     "price_gbp": {
@@ -159,8 +159,8 @@
     "price_chf": {
       "slug": "price_chf",
       "name": "فرانک سوئیس",
-      "price_raw": "3,333,700",
-      "price": 3333700,
+      "price_raw": "3,333,800",
+      "price": 3333800,
       "category": "currencies"
     },
     "price_cny": {
@@ -628,15 +628,15 @@
     "silver_925": {
       "slug": "silver_925",
       "name": "گرم نقره ۹۲۵",
-      "price_raw": "3,883,520",
-      "price": 3883520,
+      "price_raw": "3,916,650",
+      "price": 3916650,
       "category": "gold"
     },
     "silver_999": {
       "slug": "silver_999",
       "name": "گرم نقره ۹۹۹",
-      "price_raw": "4,198,400",
-      "price": 4198400,
+      "price_raw": "4,234,200",
+      "price": 4234200,
       "category": "gold"
     },
     "ime_fund_atash": {
