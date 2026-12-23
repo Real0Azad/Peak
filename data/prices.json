@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:27:49.731633Z",
+  "updated_at": "2026-12-23T15:57:18.311342Z",
   "counts": {
     "currencies": 36,
     "coins": 24,
@@ -362,15 +362,15 @@
     "price_tjs": {
       "slug": "price_tjs",
       "name": "سامانی تاجیکستان",
-      "price_raw": "300,600",
-      "price": 300600,
+      "price_raw": "301,800",
+      "price": 301800,
       "category": "currencies"
     },
     "price_tmt": {
       "slug": "price_tmt",
       "name": "منات ترکمنستان",
-      "price_raw": "786,900",
-      "price": 786900,
+      "price_raw": "786,400",
+      "price": 786400,
       "category": "currencies"
     },
     "sekee": {
