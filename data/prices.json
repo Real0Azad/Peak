@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:51:31.552866Z",
+  "updated_at": "2026-12-29T02:49:38.331484Z",
   "counts": {
     "currencies": 36,
     "coins": 24,
@@ -628,15 +628,15 @@
     "silver_925": {
       "slug": "silver_925",
       "name": "گرم نقره ۹۲۵",
-      "price_raw": "3,836,180",
-      "price": 3836180,
+      "price_raw": "3,880,760",
+      "price": 3880760,
       "category": "gold"
     },
     "silver_999": {
       "slug": "silver_999",
       "name": "گرم نقره ۹۹۹",
-      "price_raw": "4,147,200",
-      "price": 4147200,
+      "price_raw": "4,195,400",
+      "price": 4195400,
       "category": "gold"
     },
     "ime_fund_atash": {
