@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:36:50.009025Z",
+  "updated_at": "2026-12-30T00:13:35.080129Z",
   "counts": {
     "currencies": 36,
     "coins": 24,
@@ -586,8 +586,8 @@
     "gold_17_transfer": {
       "slug": "gold_17_transfer",
       "name": "حباب آبشده",
-      "price_raw": "3,773,436",
-      "price": 3773436,
+      "price_raw": "4,073,436",
+      "price": 4073436,
       "category": "gold"
     },
     "gold_17_coin": {
@@ -628,15 +628,15 @@
     "silver_925": {
       "slug": "silver_925",
       "name": "گرم نقره ۹۲۵",
-      "price_raw": "3,806,940",
-      "price": 3806940,
+      "price_raw": "3,792,570",
+      "price": 3792570,
       "category": "gold"
     },
     "silver_999": {
       "slug": "silver_999",
       "name": "گرم نقره ۹۹۹",
-      "price_raw": "4,115,600",
-      "price": 4115600,
+      "price_raw": "4,100,100",
+      "price": 4100100,
       "category": "gold"
     },
     "ime_fund_atash": {
